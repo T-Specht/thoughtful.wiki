@@ -1,1 +1,0 @@
-`npm install thoughtful --save-dev`
